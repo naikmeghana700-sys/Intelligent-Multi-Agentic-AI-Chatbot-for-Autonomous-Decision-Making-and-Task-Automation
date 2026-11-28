@@ -1,0 +1,2 @@
+# Intelligent-Multi-Agentic-AI-Chatbot-for-Autonomous-Decision-Making-and-Task-Automation
+An Intelligent Multi-Agentic AI Chatbot designed for autonomous decision-making and task automation. The system uses specialized agents such as Planner, Analyst, Executor, and Reviewer to process user requests, organize tasks, perform calculations, and generate structured responses. Developed using Python and Streamlit with JSON-based task storage.
